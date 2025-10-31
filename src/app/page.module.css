@@ -52,8 +52,9 @@
 }
 .options {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
-  width: 30rem;
+  width: 20rem;
 }
 
 /* Enable hover only on non-touch devices */
